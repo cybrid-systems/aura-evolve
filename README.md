@@ -148,7 +148,7 @@ Rules, short form (detail in the milestone docs):
 
 Reads `MINIMAX_API_KEY_FILE`, `MINIMAX_BASE_URL`, `MINIMAX_MODEL` from
 `~/.config/aura-build/minimax.env`. Default base
-`https://api.minimax.cn/v1`, model `MiniMax-M3`. `api.minimaxi.com` is
+`https://api.minimax.cn/v1`, model `MiniMax-M4`. `api.minimaxi.com` is
 rewritten to the `.cn` host. Stderr is `PROPOSE_WROTE` or `PROPOSE_FAIL`.
 Stdout stays empty. The key is never printed.
 
